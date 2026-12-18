@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lee DongHyun — Software Engineer</title>
+  <meta name="description" content="Portfolio of Lee DongHyun, a software engineer and NUS Computer Science graduate working across machine learning, data systems, and backend infrastructure." />
+  <meta name="author" content="Lee DongHyun" />
+  <meta name="theme-color" content="#0a0f14" />
+  <meta property="og:title" content="Lee DongHyun — Software Engineer" />
+  <meta property="og:description" content="Portfolio of Lee DongHyun, a software engineer and NUS Computer Science graduate working across machine learning, data systems, and backend infrastructure." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0f14'/%3E%3Ctext x='50' y='68' font-size='50' font-family='monospace' font-weight='700' text-anchor='middle' fill='%234cc9f0'%3EDH%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Lee DongHyun",
+      "jobTitle": "Software Engineer",
+      "alumniOf": "National University of Singapore",
+      "sameAs": [
+        "https://github.com/dhlee03",
+        "https://www.linkedin.com/in/donghyun-lee03"
+      ]
+    }
+  </script>
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="logo" href="#top" aria-label="Lee DongHyun — back to top">DH<span>.</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Hi, I'm</p>
+          <h1>Lee DongHyun</h1>
+          <p class="hero-role">Software Engineer <span aria-hidden="true">·</span> Machine Learning &amp; Data Systems</p>
+          <p class="lead">I build data pipelines, ML services, and the infrastructure that ships them — from fine-tuning speech models and ingesting IoT sensor data to moving services onto Kubernetes. Computer Science &amp; Data Analytics graduate of the National University of Singapore.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#experience">
+              View my experience
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn-ghost" href="assets/resume.pdf" download="LeeDongHyun_Resume.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /><path d="M12 15V3" /></svg>
+              Download résumé
+            </a>
+          </div>
+          <div class="socials" aria-label="Social links">
+            <a href="https://github.com/dhlee03" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" /></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/donghyun-lee03" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" /></svg>
+            </a>
+            <a href="mailto:dhclearsky@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="terminal" aria-hidden="true">
+          <div class="terminal-bar">
+            <i></i><i></i><i></i>
+            <span>~/donghyun — zsh</span>
+          </div>
+          <pre class="terminal-body"><code><span class="t-prompt">$</span> <span class="t-cmd">whoami</span>
+<span class="t-out">lee donghyun — software engineer</span>
+<span class="t-prompt">$</span> <span class="t-cmd">cat stack.txt</span>
+<span class="t-out">python · pytorch · postgres · kubernetes</span>
+<span class="t-prompt">$</span> <span class="t-cmd">cat education.txt</span>
+<span class="t-out">NUS — B.Comp CS, Honours (Distinction)</span>
+<span class="t-prompt">$</span> <span class="t-cmd">./contact --open</span>
+<span class="t-out">dhclearsky@gmail.com</span>
+<span class="t-prompt">$</span> <span class="t-caret">▊</span></code></pre>
+        </div>
+      </div>
+
+      <!-- Headline results, all taken from the experience section below -->
+      <div class="container">
+        <ul class="stats reveal" aria-label="Results at a glance">
+          <li class="stat">
+            <p class="stat-value">−35%</p>
+            <p class="stat-label">p95 dashboard query latency</p>
+            <p class="stat-src">Trane Technologies</p>
+          </li>
+          <li class="stat">
+            <p class="stat-value">18 <span aria-hidden="true">→</span><span class="sr-only">to</span> 11%</p>
+            <p class="stat-label">word error rate, fine-tuned speech model</p>
+            <p class="stat-src">Finger</p>
+          </li>
+          <li class="stat">
+            <p class="stat-value">40 <span aria-hidden="true">→</span><span class="sr-only">to</span> 9 min</p>
+            <p class="stat-label">from merge to release</p>
+            <p class="stat-src">TmaxSoft</p>
+          </li>
+          <li class="stat">
+            <p class="stat-value">45 / 45</p>
+            <p class="stat-label">International Baccalaureate Diploma</p>
+            <p class="stat-src">BIS Ho Chi Minh City</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">01 — About</p>
+          <h2 class="section-title">From models to production</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>I'm a software engineer who likes working where machine learning meets real systems: getting a model to be accurate, then making it fast, measurable, and dependable in production.</p>
+            <p>I studied Computer Science with a second major in Data Analytics at the National University of Singapore, focusing on artificial intelligence and database systems. Through internships at Trane Technologies, Finger, and TmaxSoft, I've shipped an IoT ingestion pipeline, fine-tuned a speech-to-text model, and moved backend services onto Kubernetes with CI/CD.</p>
+            <p>I care about results I can measure — lower latency, fewer errors, faster releases — and about clear documentation and communication, so the people around me can build on the work.</p>
+          </div>
+          <aside class="facts reveal" aria-label="Quick facts">
+            <h3>Quick facts</h3>
+            <dl>
+              <div><dt>Location</dt><dd>Singapore</dd></div>
+              <div><dt>Education</dt><dd>NUS · B.Comp Computer Science &amp; Data Analytics, Honours (Distinction)</dd></div>
+              <div><dt>Focus</dt><dd>Machine learning · Data systems · Backend infrastructure</dd></div>
+              <div><dt>Languages</dt><dd>English (full professional) · Korean (native)</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">02 — Experience</p>
+          <h2 class="section-title">Where I've worked</h2>
+          <p class="section-sub">Three internships across IoT data, speech AI, and backend infrastructure, plus a university software project.</p>
+        </div>
+        <ol class="timeline">
+
+          <li class="timeline-item reveal">
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <h3>Application Engineer Intern</h3>
+                <p class="timeline-date">Jun 2025 — Dec 2025</p>
+              </div>
+              <p class="timeline-org">Trane Technologies (NYSE: TT) · Singapore</p>
+              <ul class="timeline-points">
+                <li>Shipped an ingestion pipeline for <strong>500+ IoT sensors</strong> into PostgreSQL, reducing p95 dashboard query latency by <strong>35%</strong> using continuous aggregates.</li>
+                <li>Diagnosed and fixed a job-scheduler race condition producing <strong>~20 duplicate work orders a week</strong> by deploying idempotency keys and row-level locking; raised module test coverage from <strong>45% to 72%</strong> with new integration tests.</li>
+                <li>Replaced a manual Excel commissioning workflow with a Python report-generation service, now producing <strong>200+ HVAC reports a month</strong> across consumer sites.</li>
+                <li>Wrote technical documentation and presented the pipeline design to the engineering and operations teams.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies"><li>Python</li><li>PostgreSQL</li><li>IoT data</li><li>Integration testing</li></ul>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <h3>AI Service Development Intern</h3>
+                <p class="timeline-date">Dec 2024 — Jan 2025</p>
+              </div>
+              <p class="timeline-org">Finger · Seoul, Korea</p>
+              <ul class="timeline-points">
+                <li>Fine-tuned a Whisper-based speech-to-text model on <strong>40 hours</strong> of domain call audio, improving word error rate (WER) from <strong>18% to 11%</strong>.</li>
+                <li>Cut p95 transcription latency from <strong>5.3s to 2.6s</strong> using batched inference, after profiling showed GPU utilization at 35%.</li>
+                <li>Built an automated WER/CER (character error rate) evaluation harness across acoustic conditions and wired it into CI, replacing manual model review as the gate for model candidates.</li>
+                <li>Presented weekly evaluation results to ML engineers and the product manager, turning error analysis into model improvements.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies"><li>Whisper</li><li>Speech-to-text</li><li>GPU inference</li><li>Model evaluation</li><li>CI</li></ul>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <h3>Financial Software Dev Team Researcher Intern</h3>
+                <p class="timeline-date">May 2024 — Jul 2024</p>
+              </div>
+              <p class="timeline-org">TmaxSoft · Gyeonggi, Korea</p>
+              <ul class="timeline-points">
+                <li>Migrated <strong>5 backend services</strong> to Kubernetes with readiness and liveness probes, enabling zero-downtime rolling updates and eliminating a <strong>30-minute maintenance window</strong> per release.</li>
+                <li>Built a Jenkins pipeline running lint, unit, and integration tests on every PR, reducing mean time from merge to release from <strong>40 min to 9 min</strong>.</li>
+                <li>Reduced container image size by <strong>43%</strong> with multi-stage builds, and cut application cold-start time by <strong>30%</strong>.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies"><li>Kubernetes</li><li>Docker</li><li>Jenkins</li><li>CI/CD</li></ul>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <h3>Orbital Project <span class="badge">University project</span></h3>
+                <p class="timeline-date">May 2024 — Jul 2024</p>
+              </div>
+              <p class="timeline-org">National University of Singapore · Remote</p>
+              <ul class="timeline-points">
+                <li>Co-built a full-stack app on Firebase with a teammate, for NUS students to log results and project their degree classification.</li>
+                <li>Trained gradient-boosted regression models on historical grade data, improving MAE by <strong>33%</strong> over a linear baseline.</li>
+                <li>Redesigned the schema for grade-history retrieval, cutting page load from <strong>2.4s to 0.9s</strong>.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies"><li>Firebase</li><li>Gradient boosting</li><li>Full-stack</li></ul>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">03 — Education</p>
+          <h2 class="section-title">Where I studied</h2>
+        </div>
+        <div class="edu-grid">
+
+          <article class="edu-card reveal">
+            <div class="timeline-head">
+              <h3>National University of Singapore</h3>
+              <p class="timeline-date">Graduated Jun 2026</p>
+            </div>
+            <p class="edu-degree">Bachelor of Computing — Computer Science (major) &amp; Data Analytics (second major)</p>
+            <ul class="edu-highlights">
+              <li>Honours (Distinction)</li>
+            </ul>
+            <dl class="coursework">
+              <div><dt>Focus areas</dt><dd>Artificial Intelligence · Database Systems</dd></div>
+              <div><dt>AI &amp; ML</dt><dd>Natural Language Processing · Computer Vision and Pattern Recognition · Foundations of AI · Introduction to AI and Machine Learning</dd></div>
+              <div><dt>Mathematics &amp; Statistics</dt><dd>Probability · Probability and Statistics · Mathematical Statistics · Regression Analysis · High-Dimensional Statistical Analysis · Linear and Network Optimization · Linear Algebra</dd></div>
+              <div><dt>Data Systems</dt><dd>Big Data Systems for Data Science · Database Systems Implementation · Database Systems</dd></div>
+            </dl>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="timeline-head">
+              <h3>British International School HCMC</h3>
+              <p class="timeline-date">Graduated Jun 2022</p>
+            </div>
+            <p class="edu-degree">International Baccalaureate (IB) Diploma</p>
+            <p class="edu-meta">Ho Chi Minh City, Vietnam</p>
+            <p class="edu-score">45<span> / 45</span></p>
+            <p class="edu-meta">Final score — the maximum possible.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">04 — Skills</p>
+          <h2 class="section-title">Tools I reach for</h2>
+          <p class="section-sub">Built up through coursework in AI, statistics, and database systems, and put to work in production during internships.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">{ }</span> Languages</h3>
+            <ul class="chips">
+              <li>Python</li><li>Java</li><li>C</li><li>C++</li><li>R</li><li>SQL</li><li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">◇</span> ML &amp; Data</h3>
+            <ul class="chips">
+              <li>PyTorch</li><li>TensorFlow</li><li>Hugging Face Transformers</li><li>scikit-learn</li><li>XGBoost</li><li>pandas</li><li>NumPy</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">⌘</span> Infra &amp; Tools</h3>
+            <ul class="chips">
+              <li>Docker</li><li>Kubernetes</li><li>Jenkins (CI/CD)</li><li>PostgreSQL</li><li>MySQL</li><li>Firebase</li><li>Git &amp; GitHub</li><li>Linux</li><li>REST APIs</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">05 — Projects</p>
+          <h2 class="section-title">Projects</h2>
+        </div>
+        <div class="projects-grid">
+
+          <!-- No projects yet. When you add the first project card below,
+               delete this whole "projects-empty" block. -->
+          <div class="projects-empty reveal">
+            <p class="projects-empty-kicker">Coming soon</p>
+            <h3>Project write-ups are on the way</h3>
+            <p>I'm putting together write-ups of projects I've built. Until then, my code lives on GitHub.</p>
+            <a class="btn btn-ghost" href="https://github.com/dhlee03" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" /></svg>
+              github.com/dhlee03
+            </a>
+          </div>
+
+          <!-- PROJECT CARD TEMPLATE. To add a project: copy everything between
+               the two "copy" lines, paste it above this comment (outside it),
+               and fill in the text. Use g1, g2, g3 or g4 for the card colour.
+
+          (copy from here)
+          <article class="project-card reveal">
+            <div class="project-top g1">
+              <span class="project-glyph" aria-hidden="true">&gt;_</span>
+              <span class="project-index" aria-hidden="true">01</span>
+            </div>
+            <div class="project-body">
+              <h3>Project name</h3>
+              <p>What it does, how you built it, and the result, in one or two sentences.</p>
+              <ul class="tags"><li>Python</li><li>PyTorch</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/dhlee03/REPO-NAME" target="_blank" rel="noopener">Source</a>
+                <a href="https://LIVE-DEMO-URL" target="_blank" rel="noopener">Live demo</a>
+              </div>
+            </div>
+          </article>
+          (copy to here)
+          -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="section-kicker">06 — Contact</p>
+          <h2 class="section-title">Let's work together</h2>
+          <p class="section-sub">I'm open to software, machine learning, and data engineering roles. The fastest way to reach me is email.</p>
+          <div class="cta-row cta-center">
+            <a class="btn btn-primary" href="mailto:dhclearsky@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+              dhclearsky@gmail.com
+            </a>
+            <button class="btn btn-ghost copy-btn" type="button" data-copy="dhclearsky@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+              <span class="copy-label">Copy email</span>
+            </button>
+          </div>
+          <div class="socials socials-center" aria-label="Social links">
+            <a href="https://github.com/dhlee03" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" /></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/donghyun-lee03" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" /></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Lee DongHyun</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/dhlee03" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/donghyun-lee03" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:dhclearsky@gmail.com">Email</a></li>
+        <li><a href="#top">Back to top ↑</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
