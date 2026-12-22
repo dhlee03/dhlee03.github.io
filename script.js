@@ -1,5 +1,6 @@
-/* Portfolio interactions: theme toggle, mobile nav, scroll reveal,
-   active nav highlighting, copy-email button, footer year. */
+/* Portfolio interactions: theme toggle (with circle reveal), language
+   switch, mobile nav, scroll reveal, active nav highlighting, copy-email
+   button, footer year. */
 (() => {
   const root = document.documentElement;
 
@@ -24,10 +25,57 @@
 
   applyTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
 
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Switch theme. Where the browser supports view transitions, the new theme
+     grows out of the toggle button as an expanding circle. */
+  function switchTheme(next) {
+    if (!themeToggle || !document.startViewTransition || reduceMotion.matches) {
+      applyTheme(next);
+      return;
+    }
+    const box = themeToggle.getBoundingClientRect();
+    const x = box.left + box.width / 2;
+    const y = box.top + box.height / 2;
+    const radius = Math.hypot(
+      Math.max(x, window.innerWidth - x),
+      Math.max(y, window.innerHeight - y)
+    );
+
+    root.classList.add('theme-switching');
+    themeToggle.classList.add('is-switching');
+    const transition = document.startViewTransition(() => applyTheme(next));
+
+    transition.ready
+      .then(() => {
+        root.animate(
+          {
+            clipPath: [
+              'circle(0px at ' + x + 'px ' + y + 'px)',
+              'circle(' + radius + 'px at ' + x + 'px ' + y + 'px)',
+            ],
+          },
+          {
+            duration: 650,
+            easing: 'cubic-bezier(0.4, 0, 0.2, 1)',
+            pseudoElement: '::view-transition-new(root)',
+          }
+        );
+      })
+      .catch(() => {
+        /* transition skipped — the theme has still been applied */
+      });
+
+    transition.finished.finally(() => {
+      root.classList.remove('theme-switching');
+      themeToggle.classList.remove('is-switching');
+    });
+  }
+
   if (themeToggle) {
     themeToggle.addEventListener('click', () => {
       const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      applyTheme(next);
+      switchTheme(next);
       try {
         localStorage.setItem('theme', next);
       } catch (e) {
@@ -112,16 +160,43 @@
     sections.forEach((section) => spy.observe(section));
   }
 
-  /* ---------- Language switch: stay on the same section ---------- */
-  document.querySelectorAll('.lang-switch a').forEach((link) => {
-    link.addEventListener('click', () => {
-      const active = document.querySelector('.nav-links a.active');
-      const hash = active ? active.getAttribute('href') : window.location.hash;
-      if (hash && hash !== '#top' && window.scrollY > 200) {
-        link.setAttribute('href', link.getAttribute('href').split('#')[0] + hash);
-      }
+  /* ---------- Language switch ---------- */
+  const langSwitch = document.querySelector('.lang-switch');
+  if (langSwitch) {
+    const pageLang = root.lang === 'ko' ? 'ko' : 'en';
+
+    /* Coming back with the browser's Back button: show this page's language */
+    window.addEventListener('pageshow', () => {
+      langSwitch.setAttribute('data-active', pageLang);
     });
-  });
+
+    langSwitch.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        const target = link.getAttribute('lang');
+        if (target === pageLang) {
+          event.preventDefault();
+          return;
+        }
+
+        /* Stay on the same section in the other language */
+        const active = document.querySelector('.nav-links a.active');
+        const hash = active ? active.getAttribute('href') : window.location.hash;
+        if (hash && hash !== '#top' && window.scrollY > 200) {
+          link.setAttribute('href', link.getAttribute('href').split('#')[0] + hash);
+        }
+
+        /* Slide the highlight to the chosen language, then go there */
+        const plainClick =
+          event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
+        if (!plainClick || reduceMotion.matches) return;
+        event.preventDefault();
+        langSwitch.setAttribute('data-active', target);
+        window.setTimeout(() => {
+          window.location.href = link.href;
+        }, 230);
+      });
+    });
+  }
 
   /* ---------- Copy email ---------- */
   const copyBtn = document.querySelector('.copy-btn');

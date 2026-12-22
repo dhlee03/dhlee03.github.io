@@ -240,36 +240,90 @@ button {
   display: none;
 }
 
-/* Language switch (EN / 한국어) */
+/* Language switch (EN / 한국어): a two-option control whose highlighted
+   block sits under the selected language and slides when it changes */
 .lang-switch {
-  display: inline-flex;
-  align-items: stretch;
-  gap: 2px;
+  position: relative;
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
   height: 38px;
   padding: 3px;
   border: 1px solid var(--border);
-  border-radius: 9px;
+  border-radius: 10px;
+  background: var(--bg-soft);
+}
+.lang-thumb {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  width: calc(50% - 3px);
+  border-radius: 7px;
+  background: var(--accent);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.18);
+  transition: transform 0.26s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.lang-switch[data-active="ko"] .lang-thumb {
+  transform: translateX(100%);
 }
 .lang-switch a {
-  display: inline-flex;
-  align-items: center;
-  padding: 0 0.6rem;
-  border-radius: 6px;
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  min-width: 3.4rem;
+  padding: 0 0.7rem;
+  border-radius: 7px;
   color: var(--muted);
   font-size: 0.8rem;
   font-weight: 600;
   line-height: 1;
   white-space: nowrap;
-  transition: color 0.15s ease, background-color 0.15s ease;
+  transition: color 0.2s ease;
 }
 .lang-switch a:hover {
   color: var(--text);
-  background: var(--accent-soft);
   text-decoration: none;
 }
-.lang-switch a[aria-current="true"] {
-  color: var(--accent);
-  background: var(--accent-soft);
+.lang-switch[data-active="en"] a[lang="en"],
+.lang-switch[data-active="ko"] a[lang="ko"] {
+  color: var(--accent-contrast);
+  font-weight: 700;
+}
+
+/* Theme toggle: the icon turns in when the theme changes */
+.theme-toggle.is-switching svg {
+  animation: theme-icon-in 0.5s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+@keyframes theme-icon-in {
+  from {
+    transform: rotate(-90deg) scale(0.4);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Theme change: the new theme grows out of the toggle as a circle.
+   script.js animates the clip-path; these rules stop the default
+   cross-fade and freeze colour transitions while the circle runs. */
+html.theme-switching::view-transition-old(root),
+html.theme-switching::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html.theme-switching::view-transition-old(root) {
+  z-index: 1;
+}
+html.theme-switching::view-transition-new(root) {
+  z-index: 2;
+}
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
 }
 
 /* Theme icon visibility */
