@@ -732,6 +732,10 @@ html[data-theme="light"] .icon-sun {
   color: var(--muted);
   font-size: 0.94rem;
 }
+.project-body > p strong {
+  color: var(--text);
+  font-weight: 600;
+}
 
 .tags {
   display: flex;

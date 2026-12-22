@@ -333,21 +333,46 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="section-kicker">05 — Projects</p>
-          <h2 class="section-title">Projects</h2>
+          <h2 class="section-title">Things I've built</h2>
+          <p class="section-sub">Personal tools written in Python with no third-party dependencies. Both are open source, with tests and CI.</p>
         </div>
         <div class="projects-grid">
 
-          <!-- No projects yet. When you add the first project card below,
-               delete this whole "projects-empty" block. -->
-          <div class="projects-empty reveal">
-            <p class="projects-empty-kicker">Coming soon</p>
-            <h3>Project write-ups are on the way</h3>
-            <p>I'm putting together write-ups of projects I've built. Until then, my code lives on GitHub.</p>
-            <a class="btn btn-ghost" href="https://github.com/dhlee03" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" /></svg>
-              github.com/dhlee03
-            </a>
-          </div>
+          <article class="project-card reveal">
+            <div class="project-top g1">
+              <span class="project-glyph" aria-hidden="true">&gt; search</span>
+              <span class="project-index" aria-hidden="true">01</span>
+            </div>
+            <div class="project-body">
+              <h3>bookmark-search</h3>
+              <p>A personal search engine for bookmarks: it downloads every page you save and searches the full text, not just the title. I built three interchangeable engines — a plain SQL scan, an inverted index with BM25 ranking written from scratch, and SQLite FTS5 — and benchmarked them. On 5,000 documents, average query time fell from <strong>60 ms to 1.5 ms</strong>, about <strong>40× faster</strong>.</p>
+              <ul class="tags"><li>Python</li><li>SQLite</li><li>FTS5</li><li>BM25</li><li>Inverted index</li><li>CLI + web UI</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/dhlee03/bookmark-search" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>
+                  Source
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top g2">
+              <span class="project-glyph" aria-hidden="true">&gt; sort</span>
+              <span class="project-index" aria-hidden="true">02</span>
+            </div>
+            <div class="project-body">
+              <h3>download-sorter</h3>
+              <p>A command-line tool that sorts and renames a messy Downloads folder safely. It previews every change first, <strong>never overwrites or deletes</strong> a file, sets byte-identical duplicates aside, and can <strong>undo a run</strong> from a write-ahead journal. Property-based tests found three real bugs in the filename cleaner, and CI runs on Linux, macOS and Windows.</p>
+              <ul class="tags"><li>Python</li><li>CLI</li><li>Hypothesis</li><li>mypy strict</li><li>GitHub Actions</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/dhlee03/download-sorter" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>
+                  Source
+                </a>
+              </div>
+            </div>
+          </article>
 
           <!-- PROJECT CARD TEMPLATE. To add a project: copy everything between
                the two "copy" lines, paste it above this comment (outside it),
@@ -357,7 +382,7 @@
           <article class="project-card reveal">
             <div class="project-top g1">
               <span class="project-glyph" aria-hidden="true">&gt;_</span>
-              <span class="project-index" aria-hidden="true">01</span>
+              <span class="project-index" aria-hidden="true">03</span>
             </div>
             <div class="project-body">
               <h3>Project name</h3>
