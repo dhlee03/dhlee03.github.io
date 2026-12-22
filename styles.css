@@ -26,7 +26,8 @@
   --radius: 14px;
   --maxw: 1120px;
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    "Helvetica Neue", Arial, "Noto Sans", "Apple SD Gothic Neo",
+    "Malgun Gothic", "Noto Sans KR", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
     "Liberation Mono", "Courier New", monospace;
 }
@@ -72,6 +73,13 @@ body {
   color: var(--text);
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Korean: never break a line in the middle of a word */
+html[lang="ko"] body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: 1.75;
 }
 
 /* Soft glow behind the page content */
@@ -232,6 +240,38 @@ button {
   display: none;
 }
 
+/* Language switch (EN / 한국어) */
+.lang-switch {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 2px;
+  height: 38px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+.lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.6rem;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+.lang-switch a:hover {
+  color: var(--text);
+  background: var(--accent-soft);
+  text-decoration: none;
+}
+.lang-switch a[aria-current="true"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
 /* Theme icon visibility */
 html[data-theme="dark"] .icon-moon {
   display: none;
@@ -276,6 +316,16 @@ html[data-theme="light"] .icon-sun {
   font-size: clamp(2.4rem, 6vw, 4rem);
   line-height: 1.05;
   letter-spacing: -0.03em;
+}
+
+/* English name shown next to the Korean one */
+.name-alt {
+  display: inline-block;
+  margin-left: 0.35em;
+  font-size: 0.38em;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--muted);
 }
 
 .hero-role {
@@ -1104,6 +1154,9 @@ html[data-theme="light"] .icon-sun {
 @media (max-width: 780px) {
   .nav-toggle {
     display: inline-grid;
+  }
+  .nav-actions {
+    margin-left: auto;
   }
   .nav-links {
     position: absolute;

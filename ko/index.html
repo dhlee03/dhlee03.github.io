@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이동현 — Software Engineer</title>
+  <meta name="description" content="이동현의 포트폴리오입니다. 싱가포르 국립대학교(NUS)에서 Computer Science를 전공했고, machine learning, data systems, backend infrastructure 분야에서 일하는 Software Engineer입니다." />
+  <meta name="author" content="이동현" />
+  <meta name="theme-color" content="#0a0f14" />
+  <meta property="og:title" content="이동현 — Software Engineer" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:description" content="이동현의 포트폴리오입니다. 싱가포르 국립대학교(NUS)에서 Computer Science를 전공했고, machine learning, data systems, backend infrastructure 분야에서 일하는 Software Engineer입니다." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://dhlee03.github.io/ko/" />
+  <link rel="alternate" hreflang="en" href="https://dhlee03.github.io/" />
+  <link rel="alternate" hreflang="ko" href="https://dhlee03.github.io/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://dhlee03.github.io/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0f14'/%3E%3Ctext x='50' y='68' font-size='50' font-family='monospace' font-weight='700' text-anchor='middle' fill='%234cc9f0'%3EDH%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "이동현",
+      "alternateName": "Lee DongHyun",
+      "jobTitle": "Software Engineer",
+      "alumniOf": "National University of Singapore",
+      "sameAs": [
+        "https://github.com/dhlee03",
+        "https://www.linkedin.com/in/donghyun-lee03"
+      ]
+    }
+  </script>
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="주요 메뉴">
+      <a class="logo" href="#top" aria-label="이동현 — 맨 위로">DH<span>.</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">소개</a></li>
+        <li><a href="#experience">경력</a></li>
+        <li><a href="#education">학력</a></li>
+        <li><a href="#skills">기술</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#contact">연락처</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="언어">
+          <a href="../" lang="en" hreflang="en">EN</a>
+          <a href="./" lang="ko" hreflang="ko" aria-current="true">한국어</a>
+        </div>
+        <button class="icon-btn theme-toggle" type="button" aria-label="라이트 테마로 전환">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-label="메뉴 열기/닫기" aria-expanded="false" aria-controls="nav-links">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">안녕하세요,</p>
+          <h1>이동현 <span class="name-alt" lang="en">Lee DongHyun</span></h1>
+          <p class="hero-role">Software Engineer <span aria-hidden="true">·</span> Machine Learning &amp; Data Systems</p>
+          <p class="lead">모델을 만드는 일부터 실제 서비스에 올려 운영하는 일까지 두루 경험한 개발자입니다. 음성 인식 모델을 fine-tuning하고, IoT 센서 데이터 파이프라인을 구축하고, 백엔드 서비스를 Kubernetes로 옮기는 일을 해 왔습니다. 싱가포르 국립대학교(NUS)에서 Computer Science와 Data Analytics를 전공했습니다.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#experience">
+              경력 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn-ghost" href="../assets/resume.pdf" download="LeeDongHyun_Resume.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /><path d="M12 15V3" /></svg>
+              이력서 다운로드 (영문)
+            </a>
+          </div>
+          <div class="socials" aria-label="소셜 링크">
+            <a href="https://github.com/dhlee03" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" /></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/donghyun-lee03" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" /></svg>
+            </a>
+            <a href="mailto:dhclearsky@gmail.com" aria-label="이메일">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="terminal" aria-hidden="true">
+          <div class="terminal-bar">
+            <i></i><i></i><i></i>
+            <span>~/donghyun — zsh</span>
+          </div>
+          <pre class="terminal-body"><code><span class="t-prompt">$</span> <span class="t-cmd">whoami</span>
+<span class="t-out">lee donghyun — software engineer</span>
+<span class="t-prompt">$</span> <span class="t-cmd">cat stack.txt</span>
+<span class="t-out">python · pytorch · postgres · kubernetes</span>
+<span class="t-prompt">$</span> <span class="t-cmd">cat education.txt</span>
+<span class="t-out">NUS — B.Comp CS, Honours (Distinction)</span>
+<span class="t-prompt">$</span> <span class="t-cmd">./contact --open</span>
+<span class="t-out">dhclearsky@gmail.com</span>
+<span class="t-prompt">$</span> <span class="t-caret">▊</span></code></pre>
+        </div>
+      </div>
+
+      <!-- Headline results, all taken from the experience section below -->
+      <div class="container">
+        <ul class="stats reveal" aria-label="주요 성과">
+          <li class="stat">
+            <p class="stat-value">−35%</p>
+            <p class="stat-label">대시보드 쿼리 p95 latency</p>
+            <p class="stat-src">Trane Technologies</p>
+          </li>
+          <li class="stat">
+            <p class="stat-value">18 <span aria-hidden="true">→</span><span class="sr-only">에서</span> 11%</p>
+            <p class="stat-label">음성 인식 모델 WER 개선</p>
+            <p class="stat-src">Finger</p>
+          </li>
+          <li class="stat">
+            <p class="stat-value">40 <span aria-hidden="true">→</span><span class="sr-only">에서</span> 9 min</p>
+            <p class="stat-label">merge부터 release까지 걸리는 시간</p>
+            <p class="stat-src">TmaxSoft</p>
+          </li>
+          <li class="stat">
+            <p class="stat-value">45 / 45</p>
+            <p class="stat-label">IB Diploma 만점</p>
+            <p class="stat-src">BIS Ho Chi Minh City</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">01 — 소개</p>
+          <h2 class="section-title">모델 개발부터 서비스 운영까지</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>좋은 모델을 만드는 것만큼이나, 그 모델이 실제 서비스에서 빠르고 안정적으로 돌아가게 하는 일에 관심이 많습니다. 정확도를 끌어올린 뒤에는 얼마나 빠른지, 얼마나 믿을 만한지를 숫자로 확인하는 과정을 좋아합니다.</p>
+            <p>싱가포르 국립대학교(NUS)에서 Computer Science를 전공하고 Data Analytics를 복수전공하면서 AI와 database systems를 집중적으로 공부했습니다. 학교 밖에서는 Trane Technologies, 핑거, 티맥스소프트에서 인턴으로 일하며 IoT 데이터 파이프라인을 구축하고, 음성 인식 모델을 fine-tuning하고, 백엔드 서비스를 Kubernetes와 CI/CD 환경으로 옮겼습니다.</p>
+            <p>latency가 얼마나 줄었는지, 오류가 얼마나 줄었는지, 배포가 얼마나 빨라졌는지처럼 숫자로 보여 줄 수 있는 결과를 중요하게 생각합니다. 그리고 다음 사람이 제 작업을 쉽게 이어받을 수 있도록 문서를 꼼꼼히 남기고 진행 상황을 분명하게 공유하려고 합니다.</p>
+          </div>
+          <aside class="facts reveal" aria-label="한눈에 보기">
+            <h3>한눈에 보기</h3>
+            <dl>
+              <div><dt>위치</dt><dd>싱가포르</dd></div>
+              <div><dt>학력</dt><dd>NUS Computer Science · Data Analytics 학사, Honours (Distinction)</dd></div>
+              <div><dt>관심 분야</dt><dd>Machine Learning · Data Systems · Backend Infrastructure</dd></div>
+              <div><dt>언어</dt><dd>한국어 (모국어) · 영어 (업무 능통)</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">02 — 경력</p>
+          <h2 class="section-title">이런 일을 해 왔습니다</h2>
+          <p class="section-sub">IoT 데이터, 음성 AI, 백엔드 인프라 분야에서 세 번의 인턴십을 했고, 학교에서는 팀 프로젝트로 서비스를 하나 만들었습니다.</p>
+        </div>
+        <ol class="timeline">
+
+          <li class="timeline-item reveal">
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <h3>Application Engineer 인턴</h3>
+                <p class="timeline-date">2025.06 — 2025.12</p>
+              </div>
+              <p class="timeline-org">Trane Technologies (NYSE: TT) · 싱가포르</p>
+              <ul class="timeline-points">
+                <li>IoT 센서 <strong>500여 개</strong>의 데이터를 PostgreSQL에 적재하는 파이프라인을 구축하고, continuous aggregates를 적용해 대시보드 쿼리 p95 latency를 <strong>35%</strong> 단축</li>
+                <li>job scheduler의 race condition 때문에 work order가 <strong>매주 20건가량 중복 생성</strong>되던 문제를 찾아내 idempotency key와 row-level locking으로 해결하고, integration test를 보강해 해당 모듈의 test coverage를 <strong>45%에서 72%</strong>로 개선</li>
+                <li>Excel로 일일이 작성하던 commissioning 리포트를 Python 서비스로 자동화해, 현재 여러 현장의 HVAC 리포트를 <strong>매월 200건 이상</strong> 생성</li>
+                <li>기술 문서를 작성하고, 파이프라인 설계를 엔지니어링팀과 운영팀에 발표</li>
+              </ul>
+              <ul class="tags" aria-label="사용 기술"><li>Python</li><li>PostgreSQL</li><li>IoT data</li><li>Integration testing</li></ul>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <h3>AI 서비스 개발 인턴</h3>
+                <p class="timeline-date">2024.12 — 2025.01</p>
+              </div>
+              <p class="timeline-org">핑거 (Finger) · 서울</p>
+              <ul class="timeline-points">
+                <li>도메인 통화 음성 <strong>40시간</strong> 분량으로 Whisper 기반 STT(speech-to-text) 모델을 fine-tuning해 WER(word error rate)을 <strong>18%에서 11%</strong>로 개선</li>
+                <li>profiling으로 GPU utilization이 35%에 불과한 점을 발견하고 batched inference를 도입해, 음성 변환 p95 latency를 <strong>5.3초에서 2.6초</strong>로 단축</li>
+                <li>여러 음향 조건에서 WER/CER(character error rate)을 자동 측정하는 evaluation harness를 만들어 CI에 연동하고, 사람이 직접 하던 모델 검토를 대신하는 새 모델의 통과 기준으로 사용</li>
+                <li>매주 평가 결과를 ML 엔지니어와 PM에게 공유하고, error analysis에서 찾은 문제를 모델 개선에 반영</li>
+              </ul>
+              <ul class="tags" aria-label="사용 기술"><li>Whisper</li><li>Speech-to-text</li><li>GPU inference</li><li>Model evaluation</li><li>CI</li></ul>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <h3>금융 소프트웨어 개발팀 인턴 연구원</h3>
+                <p class="timeline-date">2024.05 — 2024.07</p>
+              </div>
+              <p class="timeline-org">티맥스소프트 (TmaxSoft) · 경기</p>
+              <ul class="timeline-points">
+                <li>백엔드 서비스 <strong>5개</strong>를 Kubernetes로 이전하고 readiness/liveness probe를 적용해 무중단 rolling update를 구현, 배포할 때마다 필요했던 <strong>30분간의 서비스 점검</strong>을 제거</li>
+                <li>PR마다 lint, unit test, integration test가 자동으로 돌아가는 Jenkins pipeline을 구축해, merge부터 release까지 걸리는 시간을 평균 <strong>40분에서 9분</strong>으로 단축</li>
+                <li>multi-stage build로 container image 크기를 <strong>43%</strong> 줄이고, 애플리케이션 cold start 시간을 <strong>30%</strong> 단축</li>
+              </ul>
+              <ul class="tags" aria-label="사용 기술"><li>Kubernetes</li><li>Docker</li><li>Jenkins</li><li>CI/CD</li></ul>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <h3>Orbital Project <span class="badge">교내 프로젝트</span></h3>
+                <p class="timeline-date">2024.05 — 2024.07</p>
+              </div>
+              <p class="timeline-org">싱가포르 국립대학교 (NUS) · 원격 진행</p>
+              <ul class="timeline-points">
+                <li>NUS 학생이 성적을 입력하면 졸업 시 받게 될 degree classification을 예측해 주는 full-stack 앱을 팀원과 둘이서 Firebase로 개발</li>
+                <li>과거 성적 데이터로 gradient boosting 회귀 모델을 학습시켜, linear baseline보다 MAE를 <strong>33%</strong> 개선</li>
+                <li>성적 이력 조회에 맞게 schema를 다시 설계해 페이지 로딩 시간을 <strong>2.4초에서 0.9초</strong>로 단축</li>
+              </ul>
+              <ul class="tags" aria-label="사용 기술"><li>Firebase</li><li>Gradient boosting</li><li>Full-stack</li></ul>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">03 — 학력</p>
+          <h2 class="section-title">이렇게 공부했습니다</h2>
+        </div>
+        <div class="edu-grid">
+
+          <article class="edu-card reveal">
+            <div class="timeline-head">
+              <h3>싱가포르 국립대학교 (NUS)</h3>
+              <p class="timeline-date">2026.06 졸업</p>
+            </div>
+            <p class="edu-degree">Bachelor of Computing — Computer Science 전공 · Data Analytics 복수전공</p>
+            <ul class="edu-highlights">
+              <li>Honours (Distinction)</li>
+            </ul>
+            <dl class="coursework">
+              <div><dt>중점 분야</dt><dd>Artificial Intelligence · Database Systems</dd></div>
+              <div><dt>AI &amp; ML</dt><dd>Natural Language Processing · Computer Vision and Pattern Recognition · Foundations of AI · Introduction to AI and Machine Learning</dd></div>
+              <div><dt>수학 · 통계</dt><dd>Probability · Probability and Statistics · Mathematical Statistics · Regression Analysis · High-Dimensional Statistical Analysis · Linear and Network Optimization · Linear Algebra</dd></div>
+              <div><dt>Data Systems</dt><dd>Big Data Systems for Data Science · Database Systems Implementation · Database Systems</dd></div>
+            </dl>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="timeline-head">
+              <h3>British International School HCMC</h3>
+              <p class="timeline-date">2022.06 졸업</p>
+            </div>
+            <p class="edu-degree">International Baccalaureate (IB) Diploma</p>
+            <p class="edu-meta">베트남 호찌민</p>
+            <p class="edu-score">45<span> / 45</span></p>
+            <p class="edu-meta">최종 점수 45점 만점</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">04 — 기술</p>
+          <h2 class="section-title">이런 기술을 다룹니다</h2>
+          <p class="section-sub">수업에서 배우고, 인턴십에서 실제 서비스에 적용해 본 기술들입니다.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">{ }</span> 프로그래밍 언어</h3>
+            <ul class="chips">
+              <li>Python</li><li>Java</li><li>C</li><li>C++</li><li>R</li><li>SQL</li><li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">◇</span> ML &amp; Data</h3>
+            <ul class="chips">
+              <li>PyTorch</li><li>TensorFlow</li><li>Hugging Face Transformers</li><li>scikit-learn</li><li>XGBoost</li><li>pandas</li><li>NumPy</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">⌘</span> Infra &amp; Tools</h3>
+            <ul class="chips">
+              <li>Docker</li><li>Kubernetes</li><li>Jenkins (CI/CD)</li><li>PostgreSQL</li><li>MySQL</li><li>Firebase</li><li>Git &amp; GitHub</li><li>Linux</li><li>REST APIs</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">05 — 프로젝트</p>
+          <h2 class="section-title">이런 것들을 만들었습니다</h2>
+          <p class="section-sub">필요해서 직접 만든 Python 도구들입니다. 외부 라이브러리 없이 구현했고, 둘 다 test와 CI를 갖춘 오픈소스 프로젝트입니다.</p>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-top g1">
+              <span class="project-glyph" aria-hidden="true">&gt; search</span>
+              <span class="project-index" aria-hidden="true">01</span>
+            </div>
+            <div class="project-body">
+              <h3>bookmark-search</h3>
+              <p>북마크를 내용으로 검색할 수 있게 해 주는 개인용 검색 엔진입니다. 저장한 페이지의 본문까지 내려받아 두기 때문에 제목이 기억나지 않아도 찾을 수 있습니다. 검색 엔진은 단순 SQL scan, 직접 구현한 inverted index(BM25 ranking), SQLite FTS5 세 가지로 만들어 성능을 비교했습니다. 문서 5,000개 기준으로 평균 검색 시간이 <strong>60ms에서 1.5ms</strong>로, 약 <strong>40배</strong> 빨라졌습니다.</p>
+              <ul class="tags"><li>Python</li><li>SQLite</li><li>FTS5</li><li>BM25</li><li>Inverted index</li><li>CLI + web UI</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/dhlee03/bookmark-search" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>
+                  소스 코드
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top g2">
+              <span class="project-glyph" aria-hidden="true">&gt; sort</span>
+              <span class="project-index" aria-hidden="true">02</span>
+            </div>
+            <div class="project-body">
+              <h3>download-sorter</h3>
+              <p>뒤죽박죽인 Downloads 폴더를 종류별로 정리하고 파일명까지 깔끔하게 바꿔 주는 CLI 도구입니다. 실행 전에 무엇이 어떻게 바뀌는지 먼저 보여 주고, 어떤 파일도 <strong>덮어쓰거나 지우지 않습니다</strong>. 내용이 똑같은 중복 파일은 따로 모아 두고, write-ahead journal을 남겨 실행한 작업을 <strong>되돌릴(undo) 수 있습니다</strong>. property-based test로 파일명 처리 로직의 버그 3개를 잡았고, CI는 Linux, macOS, Windows에서 모두 돌립니다.</p>
+              <ul class="tags"><li>Python</li><li>CLI</li><li>Hypothesis</li><li>mypy strict</li><li>GitHub Actions</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/dhlee03/download-sorter" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg>
+                  소스 코드
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT CARD TEMPLATE. To add a project: copy everything between
+               the two "copy" lines, paste it above this comment (outside it),
+               and fill in the text. Use g1, g2, g3 or g4 for the card colour.
+
+          (copy from here)
+          <article class="project-card reveal">
+            <div class="project-top g1">
+              <span class="project-glyph" aria-hidden="true">&gt;_</span>
+              <span class="project-index" aria-hidden="true">03</span>
+            </div>
+            <div class="project-body">
+              <h3>Project name</h3>
+              <p>What it does, how you built it, and the result, in one or two sentences.</p>
+              <ul class="tags"><li>Python</li><li>PyTorch</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/dhlee03/REPO-NAME" target="_blank" rel="noopener">Source</a>
+                <a href="https://LIVE-DEMO-URL" target="_blank" rel="noopener">Live demo</a>
+              </div>
+            </div>
+          </article>
+          (copy to here)
+          -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="section-kicker">06 — 연락처</p>
+          <h2 class="section-title">연락 방법</h2>
+          <p class="section-sub">Software Engineering, Machine Learning, Data Engineering 분야의 기회를 찾고 있습니다. 이메일로 연락 주시는 것이 가장 빠릅니다.</p>
+          <div class="cta-row cta-center">
+            <a class="btn btn-primary" href="mailto:dhclearsky@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+              dhclearsky@gmail.com
+            </a>
+            <button class="btn btn-ghost copy-btn" type="button" data-copy="dhclearsky@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+              <span class="copy-label">이메일 복사</span>
+            </button>
+          </div>
+          <div class="socials socials-center" aria-label="소셜 링크">
+            <a href="https://github.com/dhlee03" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" /></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/donghyun-lee03" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" /></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> 이동현</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/dhlee03" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/donghyun-lee03" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:dhclearsky@gmail.com">이메일</a></li>
+        <li><a href="#top">맨 위로 ↑</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

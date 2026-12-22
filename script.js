@@ -3,6 +3,12 @@
 (() => {
   const root = document.documentElement;
 
+  /* Text set from JavaScript, per page language */
+  const text =
+    root.lang === 'ko'
+      ? { toLight: '라이트 테마로 전환', toDark: '다크 테마로 전환', copied: '복사됨!' }
+      : { toLight: 'Switch to light theme', toDark: 'Switch to dark theme', copied: 'Copied!' };
+
   /* ---------- Theme toggle ---------- */
   const themeToggle = document.querySelector('.theme-toggle');
 
@@ -11,7 +17,7 @@
     if (themeToggle) {
       themeToggle.setAttribute(
         'aria-label',
-        theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'
+        theme === 'dark' ? text.toLight : text.toDark
       );
     }
   }
@@ -106,6 +112,17 @@
     sections.forEach((section) => spy.observe(section));
   }
 
+  /* ---------- Language switch: stay on the same section ---------- */
+  document.querySelectorAll('.lang-switch a').forEach((link) => {
+    link.addEventListener('click', () => {
+      const active = document.querySelector('.nav-links a.active');
+      const hash = active ? active.getAttribute('href') : window.location.hash;
+      if (hash && hash !== '#top' && window.scrollY > 200) {
+        link.setAttribute('href', link.getAttribute('href').split('#')[0] + hash);
+      }
+    });
+  });
+
   /* ---------- Copy email ---------- */
   const copyBtn = document.querySelector('.copy-btn');
   if (copyBtn) {
@@ -137,7 +154,7 @@
         temp.remove();
       }
       copyBtn.classList.add('copied');
-      if (label) label.textContent = 'Copied!';
+      if (label) label.textContent = text.copied;
       clearTimeout(resetTimer);
       resetTimer = setTimeout(() => {
         copyBtn.classList.remove('copied');
